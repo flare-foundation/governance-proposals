@@ -9,7 +9,7 @@ title: FIP.17
 | :----------------- | :------------------------- |
 | Author             | Flare Foundation           |
 | Created            | 23-Nov-2026                |
-| Document Status    | Draft                      |
+| Document Status    | Final                      |
 | Majority Condition | 50% (required)             |
 
 ## 1. Brief Description
